@@ -8,6 +8,8 @@
 # controller建立起來
 # 4. ros2 run controller_manager spawner diff_drive_controller
 
+#good
+
 from launch import LaunchDescription
 from launch_ros.actions import Node
 from launch.actions import TimerAction
