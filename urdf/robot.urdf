@@ -1,0 +1,237 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape document_id: 81a6d1f1cef6b9d6280f49af -->
+<robot name="quadruped_robot">
+  <!-- Link main -->
+  <link name="main">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-09"/>
+      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
+    </inertial>
+    <!-- Part mc520电机模型1024线 -->
+    <visual>
+      <origin xyz="-0.0593 0.074 -0.027" rpy="1.5708 -0 -0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/mc520电机模型1024线.stl"/>
+      </geometry>
+      <material name="mc520电机模型1024线_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0593 0.074 -0.027" rpy="1.5708 -0 -0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/mc520电机模型1024线.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part mc520电机模型1024线_2 -->
+    <visual>
+      <origin xyz="0.0593 0.074 -0.027" rpy="1.5708 -0 3.14159"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/mc520电机模型1024线.stl"/>
+      </geometry>
+      <material name="mc520电机模型1024线_2_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0593 0.074 -0.027" rpy="1.5708 -0 3.14159"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/mc520电机模型1024线.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part mg513µç_úö_¼ü -->
+    <visual>
+      <origin xyz="0.0398 0.074 0" rpy="3.14159 0 1.5708"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/mg513µç_úö_¼ü.stl"/>
+      </geometry>
+      <material name="mg513µç_úö_¼ü_material">
+        <color rgba="0.745098 0.901961 0.960784 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0398 0.074 0" rpy="3.14159 0 1.5708"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/mg513µç_úö_¼ü.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part part_1 -->
+    <visual>
+      <origin xyz="0 -0.083 -0.001" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1.stl"/>
+      </geometry>
+      <material name="part_1_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0.083 -0.001" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part mg513µç_úö_¼ü_2 -->
+    <visual>
+      <origin xyz="-0.0398 0.074 0" rpy="3.14159 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/mg513µç_úö_¼ü.stl"/>
+      </geometry>
+      <material name="mg513µç_úö_¼ü_2_material">
+        <color rgba="0.745098 0.901961 0.960784 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0398 0.074 0" rpy="3.14159 -0 -1.5708"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/mg513µç_úö_¼ü.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part main -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/main.stl"/>
+      </geometry>
+      <material name="main_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/main.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link part_1 -->
+  <link name="part_1">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-09"/>
+      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
+    </inertial>
+    <!-- Part part_1_2 -->
+    <visual>
+      <origin xyz="0 0 -0.0137" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1__2.stl"/>
+      </geometry>
+      <material name="part_1_2_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0137" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1__2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from main to part_1 -->
+  <joint name="left_wheel_joint" type="continuous">
+    <origin xyz="0.0676 0.074 -0.02" rpy="-3.14159 1.5708 0"/>
+    <parent link="main"/>
+    <child link="part_1"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+  <!-- Link part_1_2 -->
+  <link name="part_1_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-09"/>
+      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
+    </inertial>
+    <!-- Part part_1_3 -->
+    <visual>
+      <origin xyz="0 0 -0.0137" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1__2.stl"/>
+      </geometry>
+      <material name="part_1_3_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0137" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1__2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from main to part_1_2 -->
+  <joint name="right_wheel_joint" type="continuous">
+    <origin xyz="-0.0676 0.074 -0.02" rpy="0 1.5708 0"/>
+    <parent link="main"/>
+    <child link="part_1_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+  <!-- Link part_1_3 -->
+  <link name="part_1_3">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-09"/>
+      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
+    </inertial>
+    <!-- Part part_1_4 -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1__3.stl"/>
+      </geometry>
+      <material name="part_1_4_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1__3.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link part_1_4 -->
+  <link name="part_1_4">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-09"/>
+      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
+    </inertial>
+    <!-- Part part_1_5 -->
+    <visual>
+      <origin xyz="0 0 0.0179374" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1__4.stl"/>
+      </geometry>
+      <material name="part_1_5_material">
+        <color rgba="0.615686 0.811765 0.929412 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0179374" rpy="-1.5708 -1.5708 0"/>
+      <geometry>
+        <mesh filename="/home/u/car_move/src/car_speed/urdf/assets/part_1__4.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from part_1_3 to part_1_4 -->
+  <joint name="wheel_front" type="continuous">
+    <origin xyz="-0.018 -0.025 -0.03" rpy="1.5708 -0 1.5708"/>
+    <parent link="part_1_3"/>
+    <child link="part_1_4"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+  <!-- Joint from main to part_1_3 -->
+  <joint name="front_upper" type="revolute">
+    <origin xyz="0 -0.083 -0.001" rpy="0 -0 0"/>
+    <parent link="main"/>
+    <child link="part_1_3"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
+  </joint>
+</robot>

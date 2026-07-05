@@ -1,0 +1,7 @@
+{
+    "documentId": "81a6d1f1cef6b9d6280f49af",
+    "outputFormat": "urdf",
+    "packageName": "car_speed/urdf",
+    "robotName": "quadruped_robot",
+    "assemblyId": "quadruped_v1"
+}
